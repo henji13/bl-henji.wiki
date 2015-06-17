@@ -1,4 +1,4 @@
-The [Best Cards Against Humanity](http://bestcardsagainsthumanity.com/best-cards-against-humanity-review/) is a multiplayer satire party game. The game is simple, A party game for horrible people! 
+The [Best Cards Against Humanity](http://bestcardsagainsthumanity.com/) is a multiplayer satire party game. The game is simple, A party game for horrible people! 
 You can see, Best Cards Against Humanity Review, New Card Games – Fourth Expansion Of Cards Against Humanity, What are Cards Against Humanity?, [Cards Against Humanity Holiday Pack](http://bestcardsagainsthumanity.com/cards-against-humanity-holiday-pack/) Review.
 
 And you can to GET FREE game, Purchase Or Download And [Print Cards Against Humanity](http://bestcardsagainsthumanity.com/purchase-download-print-cards-against-humanity/), How To Make Cards Against Humanity?, Cards Against Humanity Example Questions, Cards Against Humanity Rules.
